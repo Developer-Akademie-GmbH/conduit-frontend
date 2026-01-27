@@ -1,3 +1,3 @@
 export const environment = {
-  BACKEND_IP: "http://localhost:5000",
+  BACKEND_URL: "http://localhost:5000",
 };

@@ -15,7 +15,7 @@ export class ApiInterceptor implements HttpInterceptor {
     next: HttpHandler,
   ): Observable<HttpEvent<any>> {
     const apiReq = req.clone({
-      url: `http:/${environment.BACKEND_IP}/api${req.url}`,
+      url: `${environment.BACKEND_URL}/api${req.url}`,
     });
     return next.handle(apiReq);
   }
